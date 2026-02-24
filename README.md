@@ -2,7 +2,7 @@
 # 🏏 crickbuzz
 
 <p align="center">
-  <img src="assets/images/c1.png" width="600"/>
+  <img src="assets/images/c1.png" width="400"/>
 </p>
 
 A Flutter-based cricket application.
